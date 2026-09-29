@@ -1,66 +1,69 @@
-Retail Sales Analysis (SQL Project)
-📌 Project Overview
+## Retail Sales Analysis | SQL Project
 
-Database: p1_retail_db
-This project demonstrates practical SQL skills for retail data analysis. It covers database design, data cleaning, exploratory data analysis (EDA), and business insights extraction. The goal is to simulate how a data analyst would work with real-world retail sales data to answer business questions.
----
+### 📌 Project Overview
 
-🎯 Objectives
+Database: `p1_retail_db`
 
-1. Database Setup – Create and populate the retail sales database.
-2. Data Cleaning – Identify and handle missing or invalid records.
-3. Exploratory Data Analysis (EDA) – Uncover patterns in sales data.
-4. Business Insights – Solve business queries using SQL to drive decisions.
+Analyzed retail sales data using SQL to understand customer behavior, sales performance, and product category trends. The project covers database creation, data cleaning, exploratory data analysis, and business-focused insights to support data-driven decision-making.
 
----
-🗂 Project Structure
+### 🎯 Project Objectives
+
+1. Database Setup: Created and populated the retail sales database.
+
+2. Data Cleaning: Identified and removed incomplete or invalid records.
+
+3. Exploratory Data Analysis: Examined sales trends, customer demographics, and category performance.
+
+4. Business Insights: Used SQL queries to identify patterns and support business decisions.
+
+### 🗂 Project Workflow
 
 1. Database Setup
 
-Database Creation: p1_retail_db
+* Created the `p1_retail_db` database and `retail_sales` table.
 
-Table Creation: retail_sales
+* Structured data covering transactions, customers, product categories, quantities, pricing, and sales amounts.
 
-Columns: transaction_id, sale_date, sale_time, customer_id, gender, age, product_category, quantity_sold, price_per_unit, cogs, total_sale_amount.
----
+2. Data Cleaning & Exploration
 
-2. Data Exploration & Cleaning
+* Checked for missing values in key fields such as `customer_id` and `total_sale_amount`.
 
-Checked for missing/null values in key fields (e.g., customer_id, total_sale_amount).
-Removed incomplete records to ensure reliable analysis.
-Verified data types (date, numeric, categorical).
----
+* Removed incomplete records to improve data quality.
 
-3. Data Analysis & Business Insights
+* Verified data types and consistency across columns.
 
-Key SQL analyses performed:
-Customer Demographics – Distribution of sales across gender and age groups.
-High-Value Transactions – Identified purchases with total sales > 1000.
-Sales Trends – Monthly and seasonal patterns in revenue.
-Top Customers – Ranking of highest spenders.
-Category Insights – Most popular product categories by sales volume.
-Unique Customers per Category – Understanding product reach.
+3. SQL Analysis
 
----
+* Customer Demographics: Analyzed sales across gender and age groups.
 
-📊 Findings
+* High-Value Transactions: Identified transactions exceeding 1,000.
 
-Customer Demographics: Strong participation across all age groups; Clothing & Beauty categories dominate.
-High-Value Transactions: Premium purchases (>1000) highlight potential for loyalty programs.
-Sales Trends: Seasonal peaks suggest opportunities for targeted promotions.
-Customer Insights: Top-spending customers drive a significant share of revenue.
----
+* Sales Trends: Examined monthly revenue and seasonal patterns.
 
-📑 Reports
+* Customer Analysis: Ranked top-spending customers.
 
-Sales Summary Report – Total sales, category performance, demographic breakdown.
-Trend Analysis Report – Sales growth and seasonal variations.
-Customer Insights Report – Top customers and unique customer counts by product category.
----
+* Category Performance: Evaluated product categories by sales volume.
 
-✅ Conclusion
+* Customer Reach: Calculated unique customers across product categories.
 
-This project provides a complete SQL workflow for a retail dataset: from setup and cleaning to analysis and business insights. The results can guide marketing, inventory, and customer engagement strategies.
+### 📊 Key Insights
 
+* Category Performance: Clothing and Beauty emerged as prominent categories in the analysis.
 
----
+* High-Value Purchases: Transactions above 1,000 highlighted opportunities for targeted customer engagement.
+
+* Sales Trends: Seasonal fluctuations revealed potential opportunities for promotional campaigns.
+
+* Customer Spending: Identified top-spending customers and explored their contribution to overall sales.
+
+### 📑 Reports Generated
+
+* Sales Summary: Overall revenue, category performance, and customer demographics.
+
+* Trend Analysis: Monthly sales patterns and seasonal variations.
+
+* Customer Insights: Top customers and unique customer counts by category.
+
+### ✅ Conclusion
+
+This project demonstrates how SQL can be used to clean, analyze, and interpret retail sales data. The findings provide insights into customer spending, product performance, and sales trends that can support marketing, inventory planning, and customer engagement strategies.
